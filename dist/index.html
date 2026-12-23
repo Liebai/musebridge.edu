@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>声桥国际教育 ｜ MuseBridge</title>
+<meta name="description" content="声桥国际教育提供 1 对 1 专业小课和作品集指导，陪你打磨曲目，准备院校申请。">
+<link rel="stylesheet" href="style.css">
+<body>
+<header id="home">
+<div class="scene" aria-hidden="true"><img class="current" src="images/home.jpg" alt="" fetchpriority="high"></div>
+<div class="row top">
+<a class="brand" href="#home"><svg width="35" height="32" viewBox="0 0 36 32" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><path d="M2 20Q10 0 18 16T34 12M2 14Q10 -6 18 10T34 6M2 26Q10 6 18 22T34 18"/></svg>MuseBridge</a>
+</div>
+<div class="stage">
+<div class="copy">
+<div id="category"></div>
+<h1></h1>
+<p id="intro"></p>
+<div id="topics"></div>
+<div class="actions glass"><a href="#courses">课程详情 <span>↘</span></a><button data-contact id="consult">预约咨询 <span>›</span></button></div>
+</div>
+<nav aria-label="课程方向"></nav>
+</div>
+<div class="row bottom">
+<a class="down" href="#courses">↓　了解更多</a>
+<div class="controls">
+<div class="glass"><button aria-label="上一页" id="previous">←</button><button aria-label="下一页" id="next">→</button></div>
+<button id="play"></button>
+</div>
+</div>
+</header>
+<main>
+<section id="courses" class="wrap"><div class="sectionTitle"><h2>课程服务</h2><em>Our Programs</em></div>
+<div class="courses">
+<article><small>PRIVATE LESSONS</small><h3>1 对 1 专业小课</h3><p>有些段落已经练了很多遍，听起来却还差一点？带上正在练的曲子，和老师逐句分析技巧、音色与乐句走向。</p><details><summary>一节小课怎么上？</summary><p>以钢琴为例，如果旋律总被伴奏盖住，先录下八小节，听听哪些音抢了主旋律。再分手练习，调整触键力度，合手后录下同一段，对照两次录音找出变化。</p></details><button class="text" data-contact="1 对 1 专业小课">咨询专业小课</button></article>
+<article><small>PORTFOLIO COACHING</small><h3>作品集指导</h3><p>从目标院校的曲目要求出发，梳理现有作品，选择能体现个人风格的曲目组合，逐版打磨录音与视频。</p><details><summary>作品集如何选曲？</summary><p>假设院校要求两首风格对比鲜明的作品，可以用一首展示节奏控制与技巧，另一首突出长线条和音色变化。对照试录版本，再决定哪一组最能体现你的特点。</p></details><button class="text" data-contact="作品集指导">咨询作品集指导</button></article>
+</div></section>
+<section class="band" id="process"><div class="wrap"><div class="sectionTitle"><h2>学习流程</h2><em>How It Works</em></div>
+<div class="steps"><div><h3>聊聊你的目标</h3><p>告诉我们你的专业、正在准备的曲目和申请时间。还没确定院校，也可以从最近遇到的难题聊起。</p></div><div><h3>一起听一段录音</h3><p>选一段有代表性的演奏或演唱，标出需要调整的地方，确定下一阶段的练习重点。</p></div><div><h3>带着反馈再练习</h3><p>对比不同阶段的录音，听辨细节变化。准备作品集时，逐项核对院校要求和提交版本。</p></div></div></div></section>
+<section id="faq" class="wrap"><div class="sectionTitle"><h2>常见问题</h2><em>FAQ</em></div>
+<details><summary>专业小课和作品集指导，应该怎么选？</summary><p>如果你想解决一首曲子中的具体问题，可以从专业小课开始。如果已经有申请计划，需要确定曲目组合、规划录制或挑选提交版本，建议选择作品集指导。</p></details>
+<details><summary>还没有正式录音，可以开始咨询吗？</summary><p>可以。先写下正在练习的曲目和遇到的困难。如果有日常练习的手机录音，也可以在后续沟通时分享。</p></details>
+<details><summary>咨询前需要准备哪些院校信息？</summary><p>如果已有目标院校，建议准备申请专业、学位阶段、曲目要求页面和截止日期。尚未确定院校时，说明专业方向和预计入学年份即可。</p></details>
+</section></main>
+<footer><div class="wrap"><div class="row"><div><em>MuseBridge</em><h2>聊聊你正在练的曲子</h2></div><button class="pill" data-contact>预约咨询</button></div><div class="row"><span>© 声桥 MuseBridge</span><a href="mailto:info@musebridge.education">info@musebridge.education</a></div></div></footer>
+<dialog><div class="row"><h2>预约咨询</h2><button id="close" aria-label="关闭">×</button></div>
+<label for="course">想了解的课程</label><div class="select"><select id="course"><option>还没想好，想先聊聊</option><option>1 对 1 专业小课</option><option>作品集指导</option></select></div>
+<label for="msg">你的专业和问题</label><textarea rows="4" id="msg" placeholder="例如，我正在准备钢琴本科申请，想听听选曲建议。"></textarea>
+<button class="pill" id="mail">打开邮箱撰写咨询邮件</button><p>请在邮件应用中确认并发送。若未能打开，可直接联系 <button id="copy">info@musebridge.education</button> <span role="status"></span></p></dialog>
+<script src="site.js"></script></body></html>
